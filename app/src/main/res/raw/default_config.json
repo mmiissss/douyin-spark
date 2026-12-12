@@ -1,0 +1,45 @@
+{
+  "enableEmojiReply": true,
+  "enableSchedule": true,
+  "contacts": [
+    {
+      "name": "小明",
+      "aliases": ["小明同学"],
+      "emojiEnabled": true,
+      "replyMode": "emoji",
+      "emojiList": ["🌹", "😊", "❤️", "🌙"],
+      "textList": ["在呢", "嗯嗯", "刚看到"],
+      "scheduleEnabled": true,
+      "times": ["21:30"],
+      "messages": ["今天过得怎么样？", "吃饭了没？"],
+      "jitterMinutes": 10,
+      "skipIfAutoReplied": true
+    },
+    {
+      "name": "小红",
+      "aliases": [],
+      "emojiEnabled": true,
+      "replyMode": "text",
+      "emojiList": ["🌸", "😊"],
+      "textList": ["哈哈", "好呀"],
+      "scheduleEnabled": false,
+      "times": ["20:00"],
+      "messages": ["在忙吗？"],
+      "jitterMinutes": 8,
+      "skipIfAutoReplied": true
+    }
+  ],
+  "options": {
+    "activeStartHour": 8,
+    "activeEndHour": 23,
+    "replyDelayMinSec": 8,
+    "replyDelayMaxSec": 45,
+    "maxAutoRepliesPerDay": 5,
+    "maxScheduledPerDay": 1,
+    "sameSenderCooldownMinutes": 10,
+    "scheduledMinGapMinutes": 30,
+    "catchUpMinutes": 180,
+    "notifyOnSuccess": true,
+    "notifyOnFailure": true
+  }
+}

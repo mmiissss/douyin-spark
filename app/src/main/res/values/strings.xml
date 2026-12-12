@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">抖音续火花</string>
+    <string name="accessibility_service_label">抖音续火花无障碍服务</string>
+    <string name="notification_service_label">抖音续火花通知监听</string>
+    <string name="accessibility_desc">用于自动打开抖音会话并发送预设消息/表情。只在你开启服务后工作。</string>
+</resources>
